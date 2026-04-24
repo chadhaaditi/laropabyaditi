@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Ropa by Aditi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #FAF7F2;
+    color: #1A1A1A;
+}
+
+/* NAVBAR */
+nav {
+    background: linear-gradient(90deg, #8B1E3F, #D4AF37);
+    color: white;
+    padding: 18px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(139,30,63,0.6), rgba(0,0,0,0.5)),
+    url('pink.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 44px;
+    background: rgba(0,0,0,0.5);
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+/* SECTION */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.call { background: #8B1E3F; }
+.whatsapp { background: #25D366; }
+.map { background: #1A1A1A; }
+.instagram { background: #D4AF37; color: black; }
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #8B1E3F, #D4AF37);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    LA ROPA BY ADITI
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Style That Turns Heads</h1>
+</div>
+
+<!-- DESCRIPTION -->
+<div class="section">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+        La Ropa by Aditi is a trendy women’s fashion boutique in Anand Vihar, Delhi,
+        offering stylish, high-quality outfits at affordable prices. Each collection is curated to keep you ahead in fashion.
+        New arrivals every week—visit us or WhatsApp now before pieces sell out.
+        </p>
+    </div>
+</div>
+
+<!-- TIMING -->
+<div class="section">
+    <div class="card">
+        <h2>🕒 Opening Hours</h2>
+        <p><strong>Tuesday – Sunday:</strong> 11:00 AM – 8:00 PM</p>
+        <p><strong>Monday:</strong> Closed</p>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section">
+    <div class="card">
+        <h2>Contact</h2>
+
+        <a href="tel:+919999692654" class="btn call">Call</a>
+        <a href="https://wa.me/919999692654" class="btn whatsapp">WhatsApp</a>
+        <a href="https://maps.google.com/?q=La+Ropa+Boutique+Kiran+Vihar+Delhi" class="btn map">Directions</a>
+        <a href="https://instagram.com/laropabyaditi" class="btn instagram">Instagram</a>
+
+    </div>
+</div>
+
+<!-- GALLERY -->
+<div class="section">
+    <h2>Our Collection</h2>
+
+    <div class="gallery">
+        <img src="pink.jpg">
+        <img src="green.jpg">
+        <img src="maroon.jpg">
+        <img src="red.jpg">
+        <img src="group.jpg">
+    </div>
+</div>
+
+<footer>
+    © 2026 La Ropa by Aditi
+</footer>
+
+</body>
+</html>
